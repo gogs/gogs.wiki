@@ -13,7 +13,7 @@ Note that except otherwise stated with `final status`, all labels only represent
 |`bug`|It is a bug|
 |`deployment`|It is a(n) problem/improvement during the deployment|
 |`documentation`|Involve documentation changes|
-|`duplicate`|It is duplicated to an issue that has been filed before|
+|`duplicate`|**final status** It is duplicated to an issue that has been filed before|
 |`enhancement`|It is an enhancement of existing feature(s)|
 |`feature request`|It is a feature request|
 |`feedback needed`|Not enough or clear information to describe/undertand|
