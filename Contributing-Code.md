@@ -14,7 +14,7 @@ If you have/find any concern/problem with this document, **DO NOT** create an is
 
 1. We do not accept pull requests for locale files (`conf/locale_xx-XX.ini` files), please read the [guide](https://gogs.io/docs/features/i18n), except for `conf/locale_en-US.ini` file.
 2. Docker compose file.
-3. Pull request with a lot of changed files; we have rights to denied any pull requests that we considered too large to take time to review.
+3. Pull request with a lot of changed files; we have rights to deny any pull requests that we considered too large to take time to review.
 
 ##### Make A Claim
 
