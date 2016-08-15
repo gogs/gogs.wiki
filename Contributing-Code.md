@@ -36,5 +36,4 @@ Write a comment to the corresponding thread to claim you're working on it, so pe
 ### Final Checks
 
 1. Currently, **ALL** pull requests must be sent to `develop` branch.
-2. Sign the CLA.
-3. Code review is **VERY** strict, please be prepared for benefiting future of this project.
+2. Code review is **VERY** strict, please be prepared for benefiting future of this project.
