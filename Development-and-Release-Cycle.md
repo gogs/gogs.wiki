@@ -1,0 +1,1 @@
+This document describes development and release cycle of Gogs, starting from 0.10. The dates in this documents are not promises and will be influenced by irresistible events.
