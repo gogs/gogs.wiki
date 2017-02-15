@@ -6,11 +6,11 @@ The main purpose of this document is to design a pattern to make every minor rel
 
 - Version: `major.minor.revision.mmdd`
 
-## Release Candidate
+## Release
 
 The first release candidate of a minor version is on **Third Tuesday of Every Month**, after the first RC is published, bug fixes will be all going to branch `release/{major.minor}`, e.g. `release/0.10`. Then the cycle goes into two directions:
 
-1. If there is no bug fix for given minor release (no new commits on the branch), official release will be published in the **next Tuesday**.
-2. If there are bug fixes for given minor release (new commits are pushed to the branch), next version of RC (RC -> RC2, RC2 -> RC3) will be published instead.
+1. If there is no bug fix for given minor release (no new commits on the branch), official release will be published on **next Tuesday**.
+2. If there are bug fixes for given minor release (new commits are pushed to the branch), next version of RC (RC -> RC2, RC2 -> RC3) will be published instead on **next Tuesday**.
 
-Once the official release is published, `develop` branch will do a rebase against the release branch and remove the release branch.
+Once the official release is published, the release branch will be removed after it's been merged to `master`, and `develop` branch will do a rebase against `master` branch.
