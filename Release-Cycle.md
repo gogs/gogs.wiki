@@ -1,4 +1,4 @@
-This document describes development and release cycle of Gogs, starting from 0.10. The dates in this documents are not promises and will be influenced by irresistible events, and subject to change once reached 1.0.
+This document describes release cycle of Gogs, starting from 0.10. The dates in this documents are not promises and will be influenced by irresistible events, and subject to change once reached 1.0.
 
 The main purpose of this document is to design a pattern to make every minor release as stable as possible to encourage people who are running Gogs without restarting in long term (>6 months) to upgrade.
 
