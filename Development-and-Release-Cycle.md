@@ -1,1 +1,10 @@
-This document describes development and release cycle of Gogs, starting from 0.10. The dates in this documents are not promises and will be influenced by irresistible events.
+This document describes development and release cycle of Gogs, starting from 0.10. The dates in this documents are not promises and will be influenced by irresistible events, and subject to change once reached 1.0.
+
+## Release Candidate
+
+The first release candidate of a minor version (`major.minor.revision.mmdd`) is on **Third Tuesday of Every Month**, after the first RC is published, bug fixes will be all going to branch `release/{major.minor}`, e.g. `release/0.10`. Then the cycle goes into two directions:
+
+1. If there is no bug fix for given minor release (no new commits on the branch), official release will be published in the **next Tuesday**.
+2. If there are bug fixes for given minor release (new commits are pushed to the branch), next version of RC (RC -> RC2, RC2 -> RC3) will be published instead.
+
+Once the official release is published, `develop` branch will do a rebase against the release branch and remove the release branch.
