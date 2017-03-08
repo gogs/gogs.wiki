@@ -35,5 +35,6 @@ Write a comment to the corresponding thread to claim you're working on it, so pe
 
 ### Final Checks
 
-1. Currently, **ALL** pull requests must be sent to `develop` branch.
-2. Code review is **VERY** strict, please be prepared for benefiting future of this project.
+1. There is **no guarantees** that your pull request will be merged.
+2. Currently, **ALL** pull requests must be sent to `develop` branch.
+3. Code review is **VERY** strict, please be prepared for benefiting future of this project.
