@@ -4,19 +4,19 @@ If you have/find any concern/problem with this document, **DO NOT** create an is
 
 ### Before you start
 
-##### Those we do accept
+#### Those we do accept
 
 1. Typos in template files or code comments.
 2. Bug fixes or feature implementations (be sure to discuss first).
 2. Issues that are labeled as [help wanted](https://github.com/gogs/gogs/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) and [good first issue](https://github.com/gogs/gogs/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) (be sure to claim first to prevent two people work on the same thing!).
 
-##### Those we do not accept
+#### Those we do not accept
 
 1. We do not accept pull requests for locale files (`conf/locale_xx-XX.ini` files), please read the [guide](https://gogs.io/docs/features/i18n), except for `conf/locale_en-US.ini` file.
 2. Docker compose file.
 3. Pull request with a lot of changed files; we have rights to deny any pull requests that we considered too large to take time to review.
 
-##### Make a claim
+#### Make a claim
 
 Write a comment to the corresponding thread to claim you're working on it, so people wouldn't have conflict on what they're working on.
 
